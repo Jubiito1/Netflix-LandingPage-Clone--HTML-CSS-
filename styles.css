@@ -1,0 +1,305 @@
+:root {
+  /* ===== COLORES PRINCIPALES ===== */
+  --color-red: #e50914; /* Rojo Netflix */
+  --color-black: #000000; /* Fondo principal */
+  --color-dark: #141414; /* Fondos de secciones */
+  --color-dark-2: #181818; /* Variación para bloques */
+  --color-white: #ffffff;
+
+  /* ===== GRAYS / TEXTO ===== */
+  --color-gray-1: #e5e5e5; /* Texto gris claro */
+  --color-gray-2: #b3b3b3; /* Texto gris medio */
+  --color-gray-3: #8c8c8c; /* Texto desactivado */
+  --color-gray-4: #737373; /* Placeholder */
+  --color-gray-5: #333333; /* Bordes, FAQ cerrados */
+
+  /* ===== OVERLAYS Y SOMBRAS ===== */
+  --color-overlay: rgba(0, 0, 0, 0.6);
+  --color-overlay-strong: rgba(0, 0, 0, 0.75);
+
+  /* ===== EFECTOS (para el glow rojo y separadores) ===== */
+  --color-red-glow: rgba(229, 9, 20, 0.35); /* Luz roja suave */
+  --color-red-strong: rgba(229, 9, 20, 0.6); /* Luz roja fuerte */
+
+  /* ===== BORDES ===== */
+  --border-light: #ffffff33; /* Blanco 20% */
+  --border-dark: #333333; /* Gris oscuro (carousels y FAQ) */
+
+  --font-primary: "Source Sans 3", "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  --font-bold: "Source Sans 3", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.25rem;
+
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.2rem 8rem 0 8rem;
+}
+
+.logo {
+  width: 10rem;
+}
+
+.language-selector {
+  background: rgba(255, 255, 255, 0.01); /* fondo semitransparente */
+  color: white;
+  border: 0.063rem solid rgba(255, 255, 255, 0.4);
+  border-radius: 0.25rem;
+
+  padding: 0.1rem 1rem 0.1rem 1rem;
+}
+
+.language-menu {
+  position: absolute;
+  list-style: none;
+  background-color: var(--color-white);
+  left: 58.4rem;
+  bottom: -1.5rem;
+  li {
+    width: 100%;
+    a {
+      text-decoration: none;
+      color: var(--color-black);
+      display: block;
+      padding: 0.15rem 2.3rem 0.15rem 2.3rem;
+    }
+    :hover {
+      background-color: #004cff;
+      color: white;
+    }
+  }
+}
+
+.login-btn {
+  text-decoration: none;
+  background-color: var(--color-red);
+  color: var(--color-white);
+  border: 0.063rem solid var(--color-red);
+  border-radius: 0.189rem;
+  padding: 0.1rem 1rem 0.1rem 1rem;
+  margin-left: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-right {
+  display: flex;
+  font-weight: 600;
+  a {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.hero {
+  display: flex;
+  background-image: url(./assets/hero-background.jpg);
+  background-size: cover;
+  height: 125vh;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.hero-content {
+  margin-top: 10rem;
+  width: 30rem;
+  text-align: center;
+  h1 {
+    font-size: 3.5rem;
+    font-weight: 5000;
+    line-height: 1.1;
+  }
+  h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 1.5rem 0;
+  }
+  p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.email-form {
+  display: flex;
+  justify-content: center;
+  input {
+    padding: 1rem 10rem 1rem 1rem;
+    background-color: #171717b7;
+    color: #ffffff;
+    font-weight: 600;
+    border: rgb(135, 135, 135) 0.063rem solid;
+    border-radius: 0.189rem;
+  }
+  button {
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem 0.8rem 1.5rem;
+    margin-left: 0.5rem;
+    background-color: var(--color-red);
+    color: var(--color-white);
+    border: 0.063rem solid var(--color-red);
+    border-radius: 0.189rem;
+  }
+}
+
+main {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.trending .container .carrousel {
+  display: flex;
+}
+
+.carrousel {
+  justify-content: space-between;
+}
+
+.carrousel .card {
+  position: relative;
+  padding: 0 1rem 0 1rem;
+  img {
+    border-radius: 0.5rem;
+  }
+}
+
+.section-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  .card {
+    position: relative;
+    width: 16rem;
+    height: 20rem;
+    padding: 1rem;
+    background: linear-gradient(to bottom right, #192145, #210e17);
+    margin: 0 0.6rem;
+    border-radius: 1rem;
+    h3 {
+      font-size: 1.6rem;
+    }
+    p {
+      margin-top: 1rem;
+    }
+    svg {
+      position: absolute;
+      bottom: 1.5rem;
+      right: 0.8rem;
+      width: 4.5rem;
+      height: 4.5rem;
+    }
+  }
+}
+
+.rank {
+  position: absolute;
+  padding: 7rem 0 0 0;
+  transform: translateX(-50%);
+  font-size: 7rem;
+  font-weight: 800;
+  color: var(--color-black);
+  text-shadow: 1px 1px 0 rgb(255, 255, 255), -1px 1px 0 rgb(255, 255, 255),
+    1px -1px 0 rgb(255, 255, 255), -1px -1px 0 rgb(255, 255, 255);
+  z-index: 1000;
+}
+
+.items .item {
+  background-color: var(--color-gray-5);
+  width: 100%;
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.cta-final {
+  text-align: center;
+  input {
+    padding: 1rem 25rem 1rem 1rem;
+  }
+  p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+.footer {
+  .container {
+    max-width: 80%;
+    margin: auto;
+    margin-top: 4rem;
+    color: var(--color-gray-2);
+    font-weight: 400;
+    padding-bottom: 9rem;
+    h3 {
+      font-weight: 400;
+    }
+    a {
+      color: var(--color-gray-2);
+      :focus {
+        color: var(--color-red);
+      }
+    }
+    .footer-links {
+      margin-top: 1.5rem;
+      display: flex;
+      font-size: 1rem;
+      ul {
+        list-style: none;
+        margin-right: 6rem;
+        li {
+          margin-top: 0.7rem;
+        }
+      }
+    }
+  }
+  .language-selector {
+    width: 8rem;
+    margin: 3rem 0;
+  }
+  p {
+    font-size: 0.9rem;
+    margin-top: 2rem;
+  }
+}
+
+#last-span {
+  a {
+    color: #388bf8;
+  }
+}
